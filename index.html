@@ -31,6 +31,8 @@
   <style>
     /* Small refinements beyond Tailwind */
     .field-input:focus { outline: none; }
+    .field-input { min-width: 0; max-width: 100%; }
+    input[type="date"] { min-width: 0; width: 100%; max-width: 100%; -webkit-appearance: none; appearance: none; }
     .req::after { content: " *"; color: #dc2626; }
     @media print {
       .no-print { display: none !important; }
@@ -105,10 +107,10 @@
             <p class="mt-1 hidden text-sm text-red-600" data-error="studentName">Please enter the student's name.</p>
           </div>
 
-          <div>
+          <div class="min-w-0">
             <label for="dob" class="req mb-1.5 block text-sm font-medium text-slate-700">Date of Birth</label>
             <input id="dob" name="dob" type="date" required
-              class="field-input block w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-slate-900 shadow-sm transition focus:border-brand-600 focus:ring-2 focus:ring-brand-100" />
+              class="field-input block w-full min-w-0 max-w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-slate-900 shadow-sm transition focus:border-brand-600 focus:ring-2 focus:ring-brand-100" />
             <p class="mt-1 hidden text-sm text-red-600" data-error="dob">Please select the date of birth.</p>
           </div>
 
@@ -249,10 +251,10 @@
             </select>
           </div>
 
-          <div>
+          <div class="min-w-0">
             <label for="visitDate" class="mb-1.5 block text-sm font-medium text-slate-700">Preferred Visit / Call-back Date <span class="font-normal text-slate-400">(optional)</span></label>
             <input id="visitDate" name="visitDate" type="date"
-              class="field-input block w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-slate-900 shadow-sm transition focus:border-brand-600 focus:ring-2 focus:ring-brand-100" />
+              class="field-input block w-full min-w-0 max-w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-slate-900 shadow-sm transition focus:border-brand-600 focus:ring-2 focus:ring-brand-100" />
           </div>
 
           <div class="sm:col-span-2">
